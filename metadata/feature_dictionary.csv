@@ -1,0 +1,13 @@
+column,type,description
+Timestamp,float,Unix timestamp for the telemetry record.
+UE_id,integer,UE identifier reported in the telemetry collection pipeline.
+RRU.PrbTotDl,numeric,Total downlink PRB utilization expressed as a percentage.
+RRU.PrbTotUl,numeric,Total uplink PRB utilization expressed as a percentage.
+DRB.UEThpDl,numeric,Average UE downlink throughput.
+DRB.UEThpUl,numeric,Average UE uplink throughput.
+DRB.RlcSduTransmittedVolumeDL,numeric,Downlink RLC SDU transmitted volume during the measurement interval.
+DRB.RlcSduTransmittedVolumeUL,numeric,Uplink RLC SDU transmitted volume during the measurement interval.
+DRB.RlcSduDelayDl,numeric,Average downlink RLC SDU delay for initial packet transmission.
+DRB.RlcDelayUl,numeric,Average uplink RLC packet delay.
+label,string,Original ground-truth sublabel. Labels beginning with Benign are benign; all other labels are attacks.
+scenario,string,Experimental traffic scenario or source run name.

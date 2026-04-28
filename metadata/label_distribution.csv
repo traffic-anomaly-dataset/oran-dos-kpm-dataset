@@ -1,0 +1,17 @@
+label,samples,binary_class,percentage
+Benign_Stream,79176,benign,14.9548
+SlowHTTP_DoS,69852,attack,13.1937
+Benign_Teams,63847,benign,12.0595
+Benign_Youtube,39914,benign,7.539
+Benign_Twitch,39670,benign,7.4929
+Benign_Upload,36105,benign,6.8195
+UDP_Flood,22589,attack,4.2666
+TCP_Xmas_DoS,22195,attack,4.1922
+TCP_URG_DoS,22191,attack,4.1915
+TCP_ACK_DoS,22179,attack,4.1892
+TCP_FIN_DoS,22169,attack,4.1873
+TCP_SYN_DoS,22154,attack,4.1845
+TCP_PUSH_DoS,22144,attack,4.1826
+TCP_Ymas_DoS,22054,attack,4.1656
+ICMP_Flood,17190,attack,3.2469
+Benign_Download,6005,benign,1.1342

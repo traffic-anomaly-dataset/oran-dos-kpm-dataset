@@ -1,0 +1,9 @@
+file,scenario,rows,benign_rows,attack_rows,labels,columns
+download_labeled.csv,download,12010,6005,6005,Benign_Download:6005; SlowHTTP_DoS:6005,12
+mobile_stream_bunny_u800dos_labeled.csv,modified_mobile_stream_bunny_with_u800dos_ran_metrics,78950,39475,39475,Benign_Stream:39475; ICMP_Flood:4326; TCP_ACK_DoS:4399; TCP_FIN_DoS:4414; TCP_PUSH_DoS:4358; TCP_SYN_DoS:4400; TCP_URG_DoS:4373; TCP_Xmas_DoS:4418; TCP_Ymas_DoS:4405; UDP_Flood:4382,12
+mobile_stream_labeled.csv,modified_mobile_stream_ran_metrics,79402,39701,39701,Benign_Stream:39701; ICMP_Flood:4188; TCP_ACK_DoS:4430; TCP_FIN_DoS:4430; TCP_PUSH_DoS:4428; TCP_SYN_DoS:4423; TCP_URG_DoS:4423; TCP_Xmas_DoS:4450; TCP_Ymas_DoS:4385; UDP_Flood:4544,12
+teams01_labeled.csv,teams01,63690,31845,31845,Benign_Teams:31845; SlowHTTP_DoS:31845,12
+teams02_labeled.csv,teams02,64004,32002,32002,Benign_Teams:32002; SlowHTTP_DoS:32002,12
+twitch_labeled.csv,twitch,79340,39670,39670,Benign_Twitch:39670; ICMP_Flood:4359; TCP_ACK_DoS:4403; TCP_FIN_DoS:4357; TCP_PUSH_DoS:4428; TCP_SYN_DoS:4395; TCP_URG_DoS:4452; TCP_Xmas_DoS:4391; TCP_Ymas_DoS:4334; UDP_Flood:4551,12
+upload_labeled.csv,upload,72210,36105,36105,Benign_Upload:36105; TCP_ACK_DoS:4510; TCP_FIN_DoS:4508; TCP_PUSH_DoS:4505; TCP_SYN_DoS:4499; TCP_URG_DoS:4503; TCP_Xmas_DoS:4512; TCP_Ymas_DoS:4506; UDP_Flood:4562,12
+youtube_labeled.csv,youtube,79828,39914,39914,Benign_Youtube:39914; ICMP_Flood:4317; TCP_ACK_DoS:4437; TCP_FIN_DoS:4460; TCP_PUSH_DoS:4425; TCP_SYN_DoS:4437; TCP_URG_DoS:4440; TCP_Xmas_DoS:4424; TCP_Ymas_DoS:4424; UDP_Flood:4550,12

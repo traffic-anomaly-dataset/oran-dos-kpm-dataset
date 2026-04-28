@@ -1,0 +1,9 @@
+scenario,attack,benign,total_rows
+download,6005,6005,12010
+modified_mobile_stream_bunny_with_u800dos_ran_metrics,39475,39475,78950
+modified_mobile_stream_ran_metrics,39701,39701,79402
+teams01,31845,31845,63690
+teams02,32002,32002,64004
+twitch,39670,39670,79340
+upload,36105,36105,72210
+youtube,39914,39914,79828
